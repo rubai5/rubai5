@@ -19,7 +19,7 @@ Co-founder and CEO of **Samaya AI**, building expert AI systems for high-stakes 
 **TIME100 AI 2025**, Forbes 30 Under 30 (Science), and MIT EECS Rising Stars.
  
 ---     
- 
+  
 ### :tools: Languages      
       
 | Domain | Tools & Frameworks |    
