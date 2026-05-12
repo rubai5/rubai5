@@ -11,7 +11,7 @@ Formerly Research Scientist at Google Brain ([@GoogleAI](https://x.com/GoogleAI)
 PhD in Machine Learning from [@Cornell](https://x.com/Cornell)
 
 ---
-
+ 
 ## About
 
 Maithra Raghu is the Co-founder and CEO of **Samaya AI**, building expert AI systems for high-stakes financial research and knowledge discovery. She previously spent ~7 years as a Research Scientist at Google Brain, working on deep learning representations, human-AI collaboration, and applications in healthcare and beyond. She holds a PhD in Computer Science (Machine Learning) from Cornell University (advised by Jon Kleinberg) and completed her undergraduate and master's in Mathematics at the University of Cambridge (Trinity College).
@@ -31,7 +31,7 @@ Her work has been recognized in lists including **TIME100 AI 2025**, Forbes 30 U
 
 ---
 
-## Experience
+## Experience 
 
 - **Co-founder & CEO** — Samaya AI (2022–present)  
   Building AI agents and systems for expert financial research, knowledge synthesis, and high-stakes decision support.
