@@ -9,7 +9,7 @@
 **Cofounder and CEO** of [@Samaya_AI](https://x.com/Samaya_AI)  
 Formerly Research Scientist at Google Brain ([@GoogleAI](https://x.com/GoogleAI))  
 PhD in Machine Learning from [@Cornell](https://x.com/Cornell)
-
+ 
 ---
  
 ## About
