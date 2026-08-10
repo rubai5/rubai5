@@ -21,7 +21,7 @@ Her work has been recognized in lists including **TIME100 AI 2025**, Forbes 30 U
 ---  
 
 ### :tools: Languages
-
+ 
 | Domain | Tools & Frameworks | 
 | :--- | :--- |
 | **Statistical Analysis** | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![R](https://img.shields.io/badge/-R-276DC3?style=flat-square&logo=r&logoColor=white) ![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat-square&logo=pandas) |
