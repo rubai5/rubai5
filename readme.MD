@@ -20,7 +20,7 @@ Co-founder and CEO of **Samaya AI**, building expert AI systems for high-stakes 
  
 ---     
  
-### :tools: Languages  
+### :tools: Languages   
      
 | Domain | Tools & Frameworks |  
 | :--- | :--- |
