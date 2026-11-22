@@ -22,7 +22,7 @@ Co-founder and CEO of **Samaya AI**, building expert AI systems for high-stakes 
  
 ### :tools: Languages      
       
-| Domain | Tools & Frameworks |  
+| Domain | Tools & Frameworks |   
 | :--- | :--- |
 | **Statistical Analysis** | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![R](https://img.shields.io/badge/-R-276DC3?style=flat-square&logo=r&logoColor=white) ![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat-square&logo=pandas) |
 | **Algorithmic Trading** | ![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white) ![QuantConnect](https://img.shields.io/badge/-QuantConnect-C0392B?style=flat-square) |
