@@ -16,7 +16,7 @@ PhD in Machine Learning from [@Cornell](https://x.com/Cornell)
 
 Co-founder and CEO of **Samaya AI**, building expert AI systems for high-stakes financial research and knowledge discovery. She previously spent ~7 years as a Research Scientist at Google Brain, working on deep learning representations, human-AI collaboration, and applications in healthcare and beyond. She holds a PhD in Computer Science (Machine Learning) from Cornell University (advised by Jon Kleinberg) and completed her undergraduate and master's in Mathematics at the University of Cambridge (Trinity College).
 
-Her work has been recognized in lists including **TIME100 AI 2025**, Forbes 30 Under 30 (Science), and MIT EECS Rising Stars.
+**TIME100 AI 2025**, Forbes 30 Under 30 (Science), and MIT EECS Rising Stars.
 
 ---  
 
@@ -55,4 +55,4 @@ Her work has been recognized in lists including **TIME100 AI 2025**, Forbes 30 U
 
 ---
 
-*Built for the trenches and the frontier.*
+*Built for the frontier.*
